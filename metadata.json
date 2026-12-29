@@ -1,0 +1,6 @@
+{
+  "name": "Teju",
+  "description": "Small-batch botanical soft drinks brewed with real pressed citrus, whole spices, and light cane sugar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
